@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="none">
+    <test verbose="2" preserve-order="true" name="C:/Users/oshadhaw.ou/Desktop/sellenium/individual/saucedemo">
+        <classes>
+            <class name="testNG.login">
+                <methods>
+                    <include name="invalidUsername"/>
+                    <include name="validUsernameInvalidPassword"/>
+                    <include name="invalidUsernameInvalidPassword"/>
+                    <include name="validDetails"/>
+                </methods>
+            </class>
+            <class name="testNG.inventory">
+                <methods>
+                    <include name="headerThreelines"/>
+                    <include name="header"/>
+                    <include name="headerincorrect"/>
+                    <include name="productsText"/>
+                    <include name="productsTextIncorrect"/>
+                    <include name="cartButton"/>
+                    <include name="verifySortAToZ"/>
+                    <include name="verifySortZToA"/>
+                    <include name="verifyPriceLowToHigh"/>
+                    <include name="verifyPriceHighToLow"/>
+                    <include name="itemNameIncorrect"/>
+                    <include name="itemName"/>
+                    <include name="itemImage"/>
+                    <include name="itemDescriptionIncorrect"/>
+                    <include name="itemDescription"/>
+                    <include name="itemPriceIncorrectCheck"/>
+                    <include name="itemPriceCheck"/>
+                    <include name="verifyAddToCartButton"/>
+                    <include name="removeFromCart"/>
+                    <include name="footerCopyright"/>
+                    <include name="allItems"/>
+                    <include name="about"/>
+                    <include name="logout"/>
+                </methods>
+            </class>
+            <class name="testNG.itemImageLink">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="backToProducts"/>
+                    <include name="headerThreelines"/>
+                    <include name="itemNameIncorrect"/>
+                    <include name="itemNameCheck"/>
+                    <include name="itemDescriptionIncorrect"/>
+                    <include name="itemDescriptionCheck"/>
+                    <include name="itemPriceIncorrectCheck"/>
+                    <include name="itemPriceCheck"/>
+                    <include name="addToCartButtonCheck"/>
+                    <include name="removeFromCart"/>
+                    <include name="footerCopyright"/>
+                    <include name="allItems"/>
+                    <include name="about"/>
+                    <include name="logout"/>
+                </methods>
+            </class>
+            <class name="testNG.itemNameLink">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="backToProducts"/>
+                    <include name="headerThreelines"/>
+                    <include name="itemNameIncorrect"/>
+                    <include name="itemNameCheck"/>
+                    <include name="itemDescriptionIncorrect"/>
+                    <include name="itemDescriptionCheck"/>
+                    <include name="itemPriceIncorrectCheck"/>
+                    <include name="itemPriceCheck"/>
+                    <include name="addToCartButtonCheck"/>
+                    <include name="removeFromCart"/>
+                    <include name="footerCopyright"/>
+                    <include name="allItems"/>
+                    <include name="about"/>
+                    <include name="logout"/>
+                </methods>
+            </class>
+            <class name="testNG.cartPage">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="productsText"/>
+                    <include name="productsTextIncorrect"/>
+                    <include name="headerThreelines"/>
+                    <include name="cartbuttonCheck"/>
+                    <include name="cartBadgeCheck"/>
+                    <include name="quantityCheck"/>
+                    <include name="quantityIncorrectCheck"/>
+                    <include name="descriptionCheck"/>
+                    <include name="descriptionIncorrectCheck"/>
+                    <include name="quantityNumberCheck"/>
+                    <include name="quantityNumberIncorrectCheck"/>
+                    <include name="itemNameCheck"/>
+                    <include name="itemNameIncorrectCheck"/>
+                    <include name="itemNameLinkCheck"/>
+                    <include name="itemDescriptionCheck"/>
+                    <include name="itemDescriptionIncorrectCheck"/>
+                    <include name="itemPricecheck"/>
+                    <include name="itemPriceIncorrectCheck"/>
+                    <include name="continueButtonCheck"/>
+                    <include name="checkoutButtonCheck"/>
+                </methods>
+            </class>
+            <class name="testNG.checkoutStepOne">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="CheckoutIncorrectText"/>
+                    <include name="CheckoutText"/>
+                    <include name="headerThreelines"/>
+                    <include name="cartbuttonCheck"/>
+                    <include name="cartBadgeCheck"/>
+                    <include name="cancelButton"/>
+                    <include name="checkoutButtonAfterCancel"/>
+                    <include name="firstNameDisplay"/>
+                    <include name="lastNameDisplay"/>
+                    <include name="ZipCodeDisplay"/>
+                    <include name="sendKeysFirstName"/>
+                    <include name="sendKeysLastName"/>
+                    <include name="ZipCodeSendKeys"/>
+                    <include name="onlyFirstNameAndContinue"/>
+                    <include name="onlyLastNameAndContinue"/>
+                    <include name="onlyZipcodeAndContinue"/>
+                    <include name="firstNameLastNameAndContinue"/>
+                    <include name="firstNameZipCodeAndContinue"/>
+                    <include name="lastNameZipCodeAndContinue"/>
+                    <include name="cancelButtonWithFilled"/>
+                    <include name="checkoutButtonAfterCancelWithFilled"/>
+                    <include name="continueButtonWorks"/>
+                </methods>
+            </class>
+            <class name="testNG.checkoutOverview">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="CheckoutIncorrectText"/>
+                    <include name="CheckoutText"/>
+                    <include name="headerThreelines"/>
+                    <include name="cartbuttonCheck"/>
+                    <include name="cartBadgeCheck"/>
+                    <include name="quantityCheck"/>
+                    <include name="descriptionIncorrectCheck"/>
+                    <include name="descriptionCheck"/>
+                    <include name="quantityNumberIncorrectCheck"/>
+                    <include name="quantityNumberCheck"/>
+                    <include name="itemNameCheck"/>
+                    <include name="itemNameIncorrectCheck"/>
+                    <include name="itemNameLinkCheck"/>
+                    <include name="itemDescriptionCheck"/>
+                    <include name="itemDescriptionIncorrectCheck"/>
+                    <include name="itemPricecheck"/>
+                    <include name="itemPriceIncorrectcheck"/>
+                    <include name="paymentInfoIncorrectCheck"/>
+                    <include name="paymentInfoCheck"/>
+                    <include name="paymentNumberCheck"/>
+                    <include name="paymentNumberIncorrectCheck"/>
+                    <include name="ShippingInfoCheck"/>
+                    <include name="ShippinginformationCheck"/>
+                    <include name="ShippinginformationIncorrectCheck"/>
+                    <include name="TotalPriceCheck"/>
+                    <include name="TotalPriceIncorrectCheck"/>
+                    <include name="TotalPriceDetailCheck"/>
+                    <include name="TotalPriceDetailIncorrectCheck"/>
+                    <include name="taxPriceCheck"/>
+                    <include name="taxPriceIncorrectCheck"/>
+                    <include name="finalTotalCheck"/>
+                    <include name="finalTotalIncorrectCheck"/>
+                    <include name="cancelButton"/>
+                    <include name="finishButton"/>
+                </methods>
+            </class>
+            <class name="testNG.completePage">
+                <methods>
+                    <include name="headerincorrect"/>
+                    <include name="headerName"/>
+                    <include name="CheckoutIncorrectText"/>
+                    <include name="CheckoutText"/>
+                    <include name="headerThreelines"/>
+                    <include name="cartbuttonCheck"/>
+                    <include name="cartBadgeCheck"/>
+                    <include name="thankyouBadgeCheck"/>
+                    <include name="thankyouTextIncorrectCheck"/>
+                    <include name="thankyouTextCheck"/>
+                    <include name="thankyouIncorrectContent"/>
+                    <include name="thankyouContent"/>
+                    <include name="backButtonCheck"/>
+                </methods>
+            </class>
+            <class name="testNG.addToCart">
+                <methods>
+                    <include name="addToCartNoItem"/>
+                    <include name="addToCartWithOneItem"/>
+                    <include name="removeButton"/>
+                    <include name="addToCartWithTwoItems"/>
+                    <include name="addToCartButton"/>
+                    <include name="removeButtonAddToCart"/>
+                    <include name="itemNameLink"/>
+                    <include name="removeButtonOnLink"/>
+                    <include name="addToCartButtonOnLink"/>
+                    <include name="CartBadgeOnLink"/>
+                    <include name="cartButtonOnLink"/>
+                    <include name="continueShoppingButton"/>
+                    <include name="checkAddToCartButtonAgain"/>
+                    <include name="checkBadgeIncreaseAgain"/>
+                    <include name="addToCartButtonAgain"/>
+                    <include name="checkoutButton"/>
+                    <include name="addToCartButtonOnCheckout"/>
+                    <include name="checkoutButtonAgain"/>
+                    <include name="continueButtonWorks"/>
+                    <include name="cartButtonInStepTwo"/>
+                    <include name="itemLinkOnStepTwo"/>
+                    <include name="cancelButtonOnStepTwo"/>
+                    <include name="finishButton"/>
+                    <include name="backHomeButton"/>
+                    <include name="cartBadgeZero"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
